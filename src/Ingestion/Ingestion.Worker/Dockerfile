@@ -5,7 +5,7 @@
 # output is copied into the much smaller ASP.NET runtime image.
 
 # ---- build ------------------------------------------------------------------
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS build
 WORKDIR /src
 
 # Project files first, then restore. Docker caches each step, so as long as
