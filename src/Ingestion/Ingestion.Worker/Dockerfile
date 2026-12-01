@@ -21,7 +21,7 @@ RUN dotnet publish src/Ingestion/Ingestion.Worker/Ingestion.Worker.csproj \
     --configuration Release --no-restore --output /app
 
 # ---- runtime ----------------------------------------------------------------
-FROM mcr.microsoft.com/dotnet/aspnet:10.0 AS runtime
+FROM mcr.microsoft.com/dotnet/aspnet:11.0 AS runtime
 WORKDIR /app
 COPY --from=build /app .
 
